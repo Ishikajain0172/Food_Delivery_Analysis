@@ -1,0 +1,25 @@
+issue,rule_applied,rows_affected
+Duplicate restaurant IDs (restaurants.csv),"Checked only; any repeated ID would be reported here, not removed",0
+Inconsistent area text (customers.csv),Trim spaces and use Title Case,0
+Invalid signup dates (customers.csv),Set to empty so the row is kept,0
+Duplicate customer IDs (customers.csv),"Checked only; any repeated ID would be reported here, not removed",0
+Rows loaded (orders.csv),"Raw rows read, no changes made",10350
+Inconsistent restaurant names,"Trim spaces, collapse repeats, match ignoring case to the master list",1551
+Inconsistent area text,Trim spaces and use Title Case,828
+Missing order ID,Moved to orders_review.csv,0
+Exact duplicate orders,"Same values in every field: keep first copy, extra copies saved to removed_duplicates.csv",300
+"Conflicting records (same order ID, different values)",All rows with that ID moved to orders_review.csv; no guess about which is right,100
+Missing restaurant name,Moved to orders_review.csv,28
+Restaurant not in master list,Moved to orders_review.csv,0
+Invalid order date and time,Not in format %Y-%m-%d %H:%M:%S: moved to orders_review.csv,39
+Missing ratings,Kept empty (never 0 or an average) and flagged in rating_missing,1182
+Invalid ratings,Outside 1 to 5 or not a whole number: set to empty and flagged,99
+Missing delivery times,Kept empty and not used in time analysis,197
+Invalid delivery times,"Zero, negative or not a whole number: set to empty",79
+Very long deliveries,Flagged in long_delivery when time > Q3 + 1.5 x IQR (limit 54.5 min); rows kept,490
+Missing or non-numeric order amount,Checked only; row kept,0
+Customer ID not in customers.csv,Checked only; row kept,0
+Rows in orders_clean.csv,Result of all rules above,9883
+Rows in orders_review.csv,Set aside for a person to check; reason is in review_reason,167
+Rows in removed_duplicates.csv,Extra copies of exact duplicates,300
+Row check,Raw rows = clean + review + removed duplicates,10350

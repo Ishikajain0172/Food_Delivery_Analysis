@@ -1,0 +1,51 @@
+restaurant_id,restaurant_name,cuisine,area
+R001,Spice Kitchen,North Indian,North
+R002,Spice Bowl,South Indian,South
+R003,Spice Tandoor,North Indian,Central
+R004,Spice Corner,Pizza,North
+R005,Spice House,South Indian,South
+R006,Royal Kitchen,North Indian,Central
+R007,Royal Bowl,Biryani,West
+R008,Royal Tandoor,Biryani,East
+R009,Royal Corner,North Indian,South
+R010,Royal House,Chinese,East
+R011,Green Kitchen,Chinese,North
+R012,Green Bowl,North Indian,East
+R013,Green Tandoor,Biryani,East
+R014,Green Corner,Pizza,Central
+R015,Green House,Pizza,North
+R016,Urban Kitchen,Biryani,East
+R017,Urban Bowl,North Indian,North
+R018,Urban Tandoor,Chinese,North
+R019,Urban Corner,North Indian,West
+R020,Urban House,Chinese,South
+R021,Golden Kitchen,South Indian,East
+R022,Golden Bowl,North Indian,Central
+R023,Golden Tandoor,Biryani,South
+R024,Golden Corner,Pizza,East
+R025,Golden House,Biryani,South
+R026,Tasty Kitchen,North Indian,South
+R027,Tasty Bowl,Chinese,West
+R028,Tasty Tandoor,South Indian,Central
+R029,Tasty Corner,Chinese,South
+R030,Tasty House,Pizza,West
+R031,Happy Kitchen,South Indian,South
+R032,Happy Bowl,Biryani,East
+R033,Happy Tandoor,Pizza,Central
+R034,Happy Corner,South Indian,South
+R035,Happy House,North Indian,North
+R036,Classic Kitchen,South Indian,South
+R037,Classic Bowl,Pizza,Central
+R038,Classic Tandoor,Pizza,Central
+R039,Classic Corner,Biryani,East
+R040,Classic House,North Indian,North
+R041,Red Kitchen,Biryani,East
+R042,Red Bowl,Chinese,North
+R043,Red Tandoor,South Indian,West
+R044,Red Corner,Chinese,Central
+R045,Red House,Biryani,North
+R046,Blue Kitchen,Chinese,Central
+R047,Blue Bowl,South Indian,East
+R048,Blue Tandoor,Biryani,Central
+R049,Blue Corner,Biryani,East
+R050,Blue House,North Indian,East

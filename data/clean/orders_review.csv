@@ -1,0 +1,168 @@
+order_id,customer_id,restaurant,area,order_datetime,order_amount,delivery_time_min,rating,review_reason
+O006385,C00944,Green Kitchen,North,2026-06-25 17:50:00,617.63,33,4,conflicting_record
+O004203,C00363,Golden Tandoor,South,2026-10-16 12:01:00,526.12,38,3,conflicting_record
+O006978,C01251,Golden House,South,2026-08-03 10:44:00,183.76,41,4,conflicting_record
+O000467,C01132,Classic Corner,East,2026-11-17 20:03:00,470.06,33,4,conflicting_record
+O008615,C00386,Red Bowl,North,2026-10-26 21:05:00,680.19,36,4,conflicting_record
+O007348,C01686,,Central,2026-11-06 12:54:00,830.76,31,,conflicting_record
+O004277,C00419,Classic Corner,East,2026-09-07 20:57:00,509.95,41,5,conflicting_record
+O002049,C01224,Golden Tandoor,South,2026-10-01 21:19:00,343.81,29,3,conflicting_record
+O001016,C01258,Green House,North,not recorded,912.56,49,3,conflicting_record
+O006924,C01383,Tasty Corner,South,2026-11-25 12:03:00,386.41,24,4,conflicting_record
+O007033,C01731,Classic House,North,2026-08-10 19:12:00,863.65,27,3,conflicting_record
+O009429,C01421,Classic House,North,2026-06-27 12:13:00,387.75,26,,conflicting_record
+O000574,C00185,Urban Corner,West,2026-07-27 20:48:00,756.7,32,4,conflicting_record
+O003007,C01795,Urban Kitchen,East,2026-08-04 15:13:00,247.08,27,4,conflicting_record
+O004799,C01979,Happy House,North,2026-11-14 15:40:00,618.27,53,5,conflicting_record
+O000272,C00328,Tasty House,West,2026-06-22 18:24:00,465.37,43,3,conflicting_record
+O007185,C00421,Urban Kitchen,East,2026-09-17 19:53:00,507.52,43,4,conflicting_record
+O004203,C00363,Golden Tandoor,South,2026-10-16 12:01:00,576.12,38,3,conflicting_record
+O009231,C00655,Tasty Tandoor,Central,2026-07-16 21:10:00,842.97,15,4,conflicting_record
+O006396,C01695,Classic Bowl,Central,2026-08-11 22:47:00,496.94,42,3,conflicting_record
+O009039,C00259,Spice Tandoor,Central,2026-07-08 21:40:00,876.07,39,2,conflicting_record
+O001030,C00193,Urban Bowl,North,2026-06-03 13:23:00,880.61,22,5,conflicting_record
+O002495,C01285,Happy Corner,South,2026-08-28 20:36:00,499.9,38,4,conflicting_record
+O006396,C01695,Classic Bowl,Central,2026-08-11 22:47:00,446.94,42,3,conflicting_record
+O004694,C01573,Royal Bowl,West,2026-09-25 17:23:00,157.26,37,4,conflicting_record
+O000776,C00788,Spice Bowl,South,2026-09-18 15:22:00,655.68,34,5,conflicting_record
+O007868,C00697,Classic Corner,East,2026-09-08 21:53:00,741.9,38,4,conflicting_record
+O002495,C01285,Happy Corner,South,2026-08-28 20:36:00,549.9,38,4,conflicting_record
+O001001,C01582,Golden Tandoor,South,2026-10-07 16:31:00,656.69,111,2,conflicting_record
+O006924,C01383,Tasty Corner,South,2026-11-25 12:03:00,336.41,24,4,conflicting_record
+O007185,C00421,Urban Kitchen,East,2026-09-17 19:53:00,557.52,43,4,conflicting_record
+O008615,C00386,Red Bowl,North,2026-10-26 21:05:00,630.19,36,4,conflicting_record
+O002181,C01869,Spice Tandoor,Central,2026-11-26 13:38:00,867.21,37,2,conflicting_record
+O001001,C01582,Golden Tandoor,South,2026-10-07 16:31:00,706.69,111,2,conflicting_record
+O002049,C01224,Golden Tandoor,South,2026-10-01 21:19:00,293.81,29,3,conflicting_record
+O003836,C00648,,South,2026-08-02 20:23:00,724.46,21,,conflicting_record
+O004799,C01979,Happy House,North,2026-11-14 15:40:00,568.27,53,5,conflicting_record
+O009039,C00259,Spice Tandoor,Central,2026-07-08 21:40:00,826.07,39,2,conflicting_record
+O004277,C00419,Classic Corner,East,2026-09-07 20:57:00,459.95,41,5,conflicting_record
+O008819,C00147,Red Bowl,North,2026-08-05 19:38:00,275.86,23,4,conflicting_record
+O007660,C01398,Classic Corner,East,2026-11-03 11:06:00,766.31,42,4,conflicting_record
+O000776,C00788,Spice Bowl,South,2026-09-18 15:22:00,705.68,34,5,conflicting_record
+O007847,C01602,Urban Tandoor,North,2026-11-26 12:42:00,761.64,146,4,conflicting_record
+O007348,C01686,,Central,2026-11-06 12:54:00,780.76,31,,conflicting_record
+O000467,C01132,Classic Corner,East,2026-11-17 20:03:00,420.06,33,4,conflicting_record
+O007847,C01602,Urban Tandoor,North,2026-11-26 12:42:00,711.64,146,4,conflicting_record
+O002323,C01920,Royal Tandoor,East,2026-11-13 18:17:00,582.02,32,4,conflicting_record
+O002240,C01118,Spice Kitchen,North,2026-10-05 23:48:00,177.98,35,4,conflicting_record
+O002181,C01869,Spice Tandoor,Central,2026-11-26 13:38:00,917.21,37,2,conflicting_record
+O009312,C01769,Spice Bowl,South,2026-10-18 22:37:00,518.73,41,3,conflicting_record
+O009141,C01038,Classic Bowl,Central,2026-07-10 13:29:00,615.33,15,3,conflicting_record
+O006166,C00675,Urban Corner,West,2026-07-13 19:09:00,154.63,23,,conflicting_record
+O006484,C00594,Classic Bowl,Central,2026-08-26 12:36:00,707.96,,3,conflicting_record
+O007679,C01722,Red Corner,Central,2026-11-30 15:47:00,811.78,137,3,conflicting_record
+O009109,C00138,Tasty Kitchen,South,2026-09-29 21:53:00,331.99,103,3,conflicting_record
+O006484,C00594,Classic Bowl,Central,2026-08-26 12:36:00,757.96,,3,conflicting_record
+O009231,C00655,Tasty Tandoor,Central,2026-07-16 21:10:00,792.97,15,4,conflicting_record
+O001030,C00193,Urban Bowl,North,2026-06-03 13:23:00,830.61,22,5,conflicting_record
+O000272,C00328,Tasty House,West,2026-06-22 18:24:00,415.37,43,3,conflicting_record
+O007868,C00697,Classic Corner,East,2026-09-08 21:53:00,691.9,38,4,conflicting_record
+O007100,C00110,Green Tandoor,East,2026-09-08 14:52:00,874.79,17,5,conflicting_record
+O001887,C00550,Happy Bowl,East,2026-10-06 14:29:00,682.96,29,3,conflicting_record
+O002323,C01920,Royal Tandoor,East,2026-11-13 18:17:00,632.02,32,4,conflicting_record
+O004694,C01573,Royal Bowl,West,2026-09-25 17:23:00,207.26,37,4,conflicting_record
+O003836,C00648,,South,2026-08-02 20:23:00,774.46,21,,conflicting_record
+O004508,C01712,Urban Kitchen,East,2026-07-09 12:31:00,504.7,24,,conflicting_record
+O005650,C00973,Classic House,North,2026-10-16 14:55:00,945.11,44,3,conflicting_record
+O007926,C01701,Red Bowl,North,2026-07-19 17:52:00,200.54,28,4,conflicting_record
+O001887,C00550,Happy Bowl,East,2026-10-06 14:29:00,732.96,29,3,conflicting_record
+O002240,C01118,Spice Kitchen,North,2026-10-05 23:48:00,127.98,35,4,conflicting_record
+O006041,C00026,Green Corner,Central,2026-11-19 21:47:00,625.75,86,2,conflicting_record
+O006978,C01251,Golden House,South,2026-08-03 10:44:00,133.76,41,4,conflicting_record
+O002029,C00008,Tasty Bowl,West,2026-08-17 11:28:00,601.53,29,3,conflicting_record
+O002029,C00008,Tasty Bowl,West,2026-08-17 11:28:00,551.53,29,3,conflicting_record
+O001016,C01258,Green House,North,not recorded,862.56,49,3,conflicting_record
+O006697,C01290,Spice Corner,North,2026-07-19 20:56:00,250.45,,3,conflicting_record
+O004573,C00295,Golden Corner,East,2026-07-06 21:57:00,799.03,122,3,conflicting_record
+O009312,C01769,Spice Bowl,South,2026-10-18 22:37:00,568.73,41,3,conflicting_record
+O007679,C01722,Red Corner,Central,2026-11-30 15:47:00,861.78,137,3,conflicting_record
+O003007,C01795,Urban Kitchen,East,2026-08-04 15:13:00,297.08,27,4,conflicting_record
+O003785,C00879,Tasty Tandoor,Central,2026-10-06 14:06:00,348.92,46,4,conflicting_record
+O006166,C00675,Urban Corner,West,2026-07-13 19:09:00,204.63,23,,conflicting_record
+O006041,C00026,Green Corner,Central,2026-11-19 21:47:00,675.75,86,2,conflicting_record
+O008819,C00147,Red Bowl,North,2026-08-05 19:38:00,325.86,23,4,conflicting_record
+O007660,C01398,Classic Corner,East,2026-11-03 11:06:00,716.31,42,4,conflicting_record
+O009429,C01421,Classic House,North,2026-06-27 12:13:00,437.75,26,,conflicting_record
+O005650,C00973,Classic House,North,2026-10-16 14:55:00,895.11,44,3,conflicting_record
+O007033,C01731,Classic House,North,2026-08-10 19:12:00,913.65,27,3,conflicting_record
+O006697,C01290,Spice Corner,North,2026-07-19 20:56:00,300.45,,3,conflicting_record
+O000574,C00185,Urban Corner,West,2026-07-27 20:48:00,806.7,32,4,conflicting_record
+O009109,C00138,Tasty Kitchen,South,2026-09-29 21:53:00,281.99,103,3,conflicting_record
+O007100,C00110,Green Tandoor,East,2026-09-08 14:52:00,924.79,17,5,conflicting_record
+O001875,C00807,Urban Corner,West,2026-09-09 17:48:00,895.29,38,4,conflicting_record
+O004508,C01712,Urban Kitchen,East,2026-07-09 12:31:00,554.7,24,,conflicting_record
+O001875,C00807,Urban Corner,West,2026-09-09 17:48:00,845.29,38,4,conflicting_record
+O009141,C01038,Classic Bowl,Central,2026-07-10 13:29:00,565.33,15,3,conflicting_record
+O004573,C00295,Golden Corner,East,2026-07-06 21:57:00,749.03,122,3,conflicting_record
+O003785,C00879,Tasty Tandoor,Central,2026-10-06 14:06:00,298.92,46,4,conflicting_record
+O006385,C00944,Green Kitchen,North,2026-06-25 17:50:00,667.63,33,4,conflicting_record
+O007926,C01701,Red Bowl,North,2026-07-19 17:52:00,150.54,28,4,conflicting_record
+O002868,C00122,,South,2026-06-23 12:48:00,605.15,33,,missing_restaurant
+O003266,C00128,,North,2026-10-17 18:28:00,432.18,46,,missing_restaurant
+O004251,C00214,,South,2026-08-11 21:02:00,820.32,23,4,missing_restaurant
+O006986,C01503,,Central,2026-08-28 12:31:00,632.14,22,3,missing_restaurant
+O002818,C01937,,North,2026-11-27 12:30:00,713.14,38,,missing_restaurant
+O009362,C00837,,East,2026-10-03 23:17:00,477.59,35,5,missing_restaurant
+O006898,C00103,,West,2026-11-25 20:22:00,144.62,15,3,missing_restaurant
+O008300,C00490,,South,2026-11-10 22:15:00,225.36,34,4,missing_restaurant
+O002758,C00776,,Central,2026-07-31 12:16:00,483.92,44,3,missing_restaurant
+O009688,C01370,,Central,2026-07-19 13:42:00,866.27,35,3,missing_restaurant
+O009459,C00661,,East,2026-09-16 17:05:00,654.38,12,4,missing_restaurant
+O004049,C01210,,Central,2026-06-19 22:40:00,423.62,29,4,missing_restaurant
+O000688,C00596,,North,2026-11-12 20:54:00,188.39,47,,missing_restaurant
+O001209,C00057,,Central,2026-08-30 11:46:00,676.62,32,5,missing_restaurant
+O009825,C00736,,South,2026-10-06 22:03:00,816.65,-5,4,missing_restaurant
+O009136,C00625,,Central,2026-10-27 18:40:00,192.92,41,4,missing_restaurant
+O001361,C00050,,East,2026-09-30 16:58:00,246.36,33,,missing_restaurant
+O006158,C01411,,East,2026-07-21 12:01:00,358.19,42,4,missing_restaurant
+O005175,C01293,,North,2026-06-09 12:47:00,785.46,33,3,missing_restaurant
+O006668,C01125,,Central,2026-07-06 13:48:00,325.08,,3,missing_restaurant
+O005789,C01444,,South,2026-09-29 21:47:00,162.88,19,5,missing_restaurant
+O005366,C01195,,North,2026-11-15 13:38:00,442.96,43,,missing_restaurant
+O005300,C01456,,Central,2026-11-26 18:27:00,716.82,28,4,missing_restaurant
+O003440,C01143,,South,2026-08-09 18:47:00,276.08,35,5,missing_restaurant
+O004387,C00497,,Central,2026-09-05 13:24:00,850.1,28,,missing_restaurant
+O009614,C00314,,West,2026-06-10 14:45:00,798.0,27,3,missing_restaurant
+O009745,C00242,,East,2026-08-07 18:36:00,288.07,21,4,missing_restaurant
+O007423,C00735,,South,2026-08-15 15:40:00,206.2,39,0,missing_restaurant
+O001064,C01966,Spice Kitchen,North,not recorded,642.75,23,4,invalid_datetime
+O004825,C01104,Royal Bowl,West,not recorded,186.92,27,4,invalid_datetime
+O000090,C01755,Happy Kitchen,South,not recorded,508.8,35,4,invalid_datetime
+O000381,C00759,Spice Bowl,South,not recorded,608.91,40,2,invalid_datetime
+O009999,C00164,Red Bowl,North,not recorded,352.88,36,4,invalid_datetime
+O002709,C01341,Red Tandoor,West,not recorded,429.28,24,3,invalid_datetime
+O007947,C01280,Golden Tandoor,South,not recorded,198.6,33,3,invalid_datetime
+O002497,C00203,Golden Tandoor,South,not recorded,297.78,49,,invalid_datetime
+O000329,C01744,Spice Tandoor,Central,2026-06-31 25:70:00,731.34,137,3,invalid_datetime
+O008303,C01000,Spice Bowl,South,2026-06-31 25:70:00,446.98,37,2,invalid_datetime
+O007290,C01336,Red Bowl,North,2026-06-31 25:70:00,709.31,38,,invalid_datetime
+O008083,C00696,Urban Tandoor,North,2026-13-45 12:00:00,255.1,37,4,invalid_datetime
+O001183,C01973,Tasty Tandoor,Central,2026-06-31 25:70:00,457.33,24,3,invalid_datetime
+O009443,C00930,Urban Bowl,North,2026-13-45 12:00:00,149.43,35,3,invalid_datetime
+O008847,C01769,Tasty Bowl,West,2026-06-31 25:70:00,368.85,39,3,invalid_datetime
+O008341,C01039,Golden Bowl,Central,2026-13-45 12:00:00,475.06,32,4,invalid_datetime
+O003401,C00666,Urban Bowl,North,2026-06-31 25:70:00,773.43,30,5,invalid_datetime
+O003822,C00963,Royal Kitchen,Central,not recorded,184.09,31,4,invalid_datetime
+O007971,C00541,Spice Corner,North,2026-13-45 12:00:00,556.17,44,5,invalid_datetime
+O005549,C00392,Tasty House,West,not recorded,605.24,80,2,invalid_datetime
+O003826,C00208,Spice Tandoor,Central,2026-13-45 12:00:00,746.18,41,3,invalid_datetime
+O005242,C00230,Classic House,North,2026-06-31 25:70:00,147.89,34,4,invalid_datetime
+O000109,C01780,Classic Bowl,Central,2026-13-45 12:00:00,729.12,32,3,invalid_datetime
+O008742,C01811,Happy Kitchen,South,2026-13-45 12:00:00,757.93,34,5,invalid_datetime
+O001092,C00756,Tasty Tandoor,Central,2026-13-45 12:00:00,683.99,33,5,invalid_datetime
+O006161,C00957,Green Kitchen,North,2026-06-31 25:70:00,429.31,43,3,invalid_datetime
+O002196,C01932,Spice House,South,2026-06-31 25:70:00,230.79,25,3,invalid_datetime
+O000815,C00656,Golden Kitchen,East,not recorded,563.2,21,4,invalid_datetime
+O005880,C00738,Urban Corner,West,not recorded,142.69,21,5,invalid_datetime
+O001155,C00658,Royal Bowl,West,2026-06-31 25:70:00,142.21,37,3,invalid_datetime
+O006474,C00154,Urban Tandoor,North,not recorded,146.21,41,5,invalid_datetime
+O006536,C00150,Happy House,North,2026-13-45 12:00:00,312.58,132,3,invalid_datetime
+O003561,C00517,Spice Corner,North,not recorded,608.22,22,,invalid_datetime
+O004512,C00153,Happy Tandoor,Central,2026-06-31 25:70:00,833.94,40,4,invalid_datetime
+O004338,C01361,Happy Kitchen,South,not recorded,738.62,24,5,invalid_datetime
+O004450,C00869,Golden Kitchen,East,2026-06-31 25:70:00,148.72,33,,invalid_datetime
+O005081,C00879,Golden Tandoor,South,2026-13-45 12:00:00,879.86,37,,invalid_datetime
+O008735,C00678,Urban House,South,not recorded,699.73,39,,invalid_datetime
+O008120,C01271,Classic House,North,2026-13-45 12:00:00,142.6,31,5,invalid_datetime

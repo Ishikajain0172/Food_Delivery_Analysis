@@ -1,0 +1,20 @@
+Table	Column	Type	Description	Example / Rule
+orders	order_id	Text	Order identifier. Repeats in the raw file for duplicate and conflicting records.	O005534. Format O + 6 digits; unique after cleaning
+orders	customer_id	Text	Customer who placed the order; links to customers.customer_id.	C00642. Must exist in customers
+orders	restaurant	Text	Restaurant name as typed in the order. Has blanks and messy case or spacing.	Happy Tandoor. Trim spaces, fix case, match to restaurants.restaurant_name; blank goes to review file
+orders	area	Text	Delivery area. Has messy case or spacing.	Central. One of North, South, East, West, Central after cleaning
+orders	order_datetime	Date and time	When the order was placed. Has some invalid values.	2026-06-08 13:58:00. Format YYYY-MM-DD HH:MM:SS, between 2026-06-01 and 2026-11-30; invalid goes to review file
+orders	order_amount	Decimal	Order value in rupees (currency assumed).	413.86. Range 120 to 900; a conflicting duplicate differs by +50
+orders	delivery_time_min	Integer	Delivery time in minutes. Has blanks and invalid values.	18. Valid if greater than 0; blank, 0 or negative = missing; long if above Q3 + 1.5 x IQR (54.5 in this data)
+orders	rating	Integer	Customer rating of the order. Has blanks and invalid values.	4. Valid 1 to 5; blank = missing (keep empty, never 0); -1, 0, 6, 9 = invalid
+restaurants	restaurant_id	Text	Unique restaurant identifier (primary key).	R001. Format R + 3 digits
+restaurants	restaurant_name	Text	Official restaurant name; master list for matching order names.	Spice Kitchen. 50 unique names
+restaurants	cuisine	Text	Type of food served.	North Indian. One of North Indian, South Indian, Chinese, Pizza, Biryani
+restaurants	area	Text	Area where the restaurant is located.	North. One of North, South, East, West, Central
+customers	customer_id	Text	Unique customer identifier (primary key). No personal details are stored.	C00001. Format C + 5 digits; 2,000 rows
+customers	area	Text	Customer's home area.	East. One of North, South, East, West, Central
+customers	signup_date	Date	Date the customer signed up.	2025-05-03. Format YYYY-MM-DD
+injected_issues (testing only)	order_id	Text	Order that received an injected problem.	O008307. Never use for cleaning
+injected_issues (testing only)	issue	Text	Type of problem injected, for checking your results.	missing_rating, invalid_rating, missing_delivery_time, invalid_delivery_time, invalid_datetime, missing_restaurant, inconsistent_restaurant, inconsistent_area, exact_duplicate, conflicting_record
+orders (added in cleaning)	rating_missing	Boolean	Flag: rating was missing or invalid.	TRUE / FALSE
+orders (added in cleaning)	long_delivery	Boolean	Flag: delivery time above the IQR limit; empty if delivery time is missing.	TRUE / FALSE / empty
