@@ -13,7 +13,7 @@ delivery times and restaurant rankings.
 ## Status
 - [x] Synopsis and SRS
 - [x] Synthetic dataset
-- [ ] Python cleaning
-- [ ] SQL analysis
+- [x] Python cleaning
+- [x] SQL analysis
 - [ ] Power BI dashboard
 - [ ] Final report

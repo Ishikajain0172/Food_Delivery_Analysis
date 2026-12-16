@@ -1,0 +1,7 @@
+year_num,month_num,month_name,orders,prev_month_orders,rated_orders,avg_rating,prev_month_avg_rating,rating_change,trend
+2026,6,June,1591,,1401,3.77,,,First month
+2026,7,July,1677,1591.0,1439,3.78,3.77,0.01,Up
+2026,8,August,1642,1677.0,1403,3.823,3.78,0.043,Up
+2026,9,September,1671,1642.0,1473,3.804,3.823,-0.019,Down
+2026,10,October,1715,1671.0,1485,3.76,3.804,-0.044,Down
+2026,11,November,1587,1715.0,1401,3.791,3.76,0.031,Up

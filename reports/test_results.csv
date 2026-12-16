@@ -1,0 +1,53 @@
+test_id,category,test_case,status,details
+T01,duplicate keys,orders_clean.csv: order_id is unique,PASS,"9,883 rows, all unique"
+T02,duplicate keys,restaurants_clean.csv: restaurant_id is unique,PASS,"50 rows, all unique"
+T03,duplicate keys,restaurants_clean.csv: restaurant_name is unique,PASS,"50 rows, all unique"
+T04,duplicate keys,customers_clean.csv: customer_id is unique,PASS,"2,000 rows, all unique"
+T05,duplicate keys,database fact_orders: order_id is unique,PASS,all unique
+T06,duplicate keys,database dim_restaurant: restaurant_id is unique,PASS,all unique
+T07,duplicate keys,database dim_customer: customer_id is unique,PASS,all unique
+T08,duplicate keys,database dim_date: full_date is unique,PASS,all unique
+T09,duplicate keys,orders_clean and orders_review share no order ID,PASS,"117 review IDs, none in the clean file"
+T10,required fields,orders_clean.csv: required columns have no blanks,PASS,"7 required columns complete in 9,883 rows"
+T11,required fields,restaurants_clean.csv: all columns have no blanks,PASS,4 required columns complete in 50 rows
+T12,required fields,customers_clean.csv: customer_id and area have no blanks,PASS,"2 required columns complete in 2,000 rows"
+T13,required fields,database fact_orders: key and amount columns have no NULL,PASS,8 columns complete
+T14,required fields,database dim_restaurant: all columns have no NULL,PASS,5 columns complete
+T15,required fields,database dim_customer: key columns have no NULL,PASS,3 columns complete
+T16,required fields,database dim_date: all columns have no NULL,PASS,9 columns complete
+T17,required fields,database dim_time: all columns have no NULL,PASS,3 columns complete
+T18,value ranges,rating is a whole number from 1 to 5 (blank allowed),PASS,"8,602 ratings valid"
+T19,value ranges,delivery_time_min is above 0 (blank allowed),PASS,"9,607 times valid, min 12, max 150"
+T20,value ranges,order_amount is above 0,PASS,"min 120.04, max 900.00"
+T21,value ranges,order_datetime is valid and inside the data window,PASS,2026-06-01 to 2026-11-30
+T22,value ranges,orders area is one of the 5 areas,PASS,"5 distinct values, all allowed"
+T23,value ranges,restaurants area is one of the 5 areas,PASS,"5 distinct values, all allowed"
+T24,value ranges,customers area is one of the 5 areas,PASS,"5 distinct values, all allowed"
+T25,value ranges,restaurant cuisine is one of the 5 cuisines,PASS,"5 distinct values, all allowed"
+T26,value ranges,rating_missing agrees with rating,PASS,flag agrees with rating on every row
+T27,value ranges,long_delivery follows the IQR rule,PASS,"limit 54.5 min, 490 long deliveries"
+T28,value ranges,raw rows = clean + review + removed duplicates,PASS,"10,350 = 9,883 clean + 167 review + 300 duplicates"
+T29,value ranges,database fact_orders: rating is 1 to 5 or NULL,PASS,no rows break the rule
+T30,value ranges,database fact_orders: delivery_time_min is above 0 or NULL,PASS,no rows break the rule
+T31,value ranges,database fact_orders: order_amount is above 0,PASS,no rows break the rule
+T32,value ranges,database fact_orders: time_key is an hour from 0 to 23,PASS,no rows break the rule
+T33,Python vs SQL totals,order count,PASS,"order count: Python 9,883 = SQL 9,883"
+T34,Python vs SQL totals,total revenue,PASS,"total revenue: Python 5,075,745 = SQL 5,075,745"
+T35,Python vs SQL totals,rated orders,PASS,"rated orders: Python 8,602 = SQL 8,602"
+T36,Python vs SQL totals,average rating,PASS,average rating: Python 3.7878 = SQL 3.7878
+T37,Python vs SQL totals,orders with no usable rating,PASS,"orders with no usable rating: Python 1,281 = SQL 1,281"
+T38,Python vs SQL totals,average delivery time,PASS,average delivery time: Python 36.0116 = SQL 36.0116
+T39,Python vs SQL totals,long deliveries,PASS,long deliveries: Python 490 = SQL 490
+T40,Python vs SQL totals,orders per region,PASS,"Central 1,971, East 2,054, North 2,639, South 2,351, West 868"
+T41,Python vs SQL totals,revenue per month,PASS,6 months agree
+T42,Python vs SQL totals,saved q5 result adds up to the Python order count,PASS,"q5 total 9,883 = Python 9,883"
+T43,Python vs SQL totals,saved q2 missing-rating share equals Python,PASS,12.96% in both
+T44,Python vs SQL totals,kpis.json equals the cleaned data,PASS,"9,883 orders, Rs 5,075,745.00"
+T45,dimension matches,every order restaurant is in restaurants_clean.csv,PASS,all 50 values found
+T46,dimension matches,every order customer is in customers_clean.csv,PASS,"all 1,985 values found"
+T47,dimension matches,every fact row has a dim_restaurant row,PASS,all fact rows match dim_restaurant
+T48,dimension matches,every fact row has a dim_customer row,PASS,all fact rows match dim_customer
+T49,dimension matches,every fact row has a dim_date row,PASS,all fact rows match dim_date
+T50,dimension matches,every fact row has a dim_time row,PASS,all fact rows match dim_time
+T51,dimension matches,database foreign_key_check finds no violations,PASS,no violations
+T52,dimension matches,date_key and time_key agree with order_datetime,PASS,keys agree on every row

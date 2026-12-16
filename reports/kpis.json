@@ -1,0 +1,38 @@
+{
+  "orders": {
+    "clean_orders": 9883,
+    "total_revenue_rs": 5075745.0,
+    "avg_order_value_rs": 513.58
+  },
+  "ratings": {
+    "rated_orders": 8602,
+    "avg_rating": 3.788,
+    "missing_rating_pct": 12.96
+  },
+  "delivery": {
+    "orders_with_delivery_time": 9607,
+    "avg_delivery_min": 36.0,
+    "median_delivery_min": 33.0,
+    "long_delivery_limit_min": 54.5,
+    "long_deliveries": 490,
+    "long_delivery_pct": 5.1,
+    "avg_rating_long": 2.69,
+    "avg_rating_other": 3.85,
+    "rating_gap_long_vs_other": -1.16
+  },
+  "restaurants": {
+    "restaurants_with_orders": 50,
+    "eligible_for_ranking": 45,
+    "top_restaurant": "Classic Tandoor",
+    "top_restaurant_avg_rating": 4.561,
+    "bottom_eligible_restaurant": "Classic Bowl",
+    "bottom_eligible_avg_rating": 3.0
+  },
+  "data_quality": {
+    "raw_order_rows": 10350,
+    "duplicate_rows_removed": 300,
+    "rows_set_aside_for_review": 167,
+    "clean_rows": 9883,
+    "clean_rows_pct_of_raw": 95.49
+  }
+}

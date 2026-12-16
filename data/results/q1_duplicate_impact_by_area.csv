@@ -1,0 +1,6 @@
+area,duplicate_rows,duplicate_revenue,pct_of_clean_orders,pct_of_clean_revenue,total_duplicate_rows
+North,88,50238.16,0.89,0.99,300
+South,75,39254.02,0.76,0.77,300
+East,56,29836.65,0.57,0.59,300
+Central,53,27414.61,0.54,0.54,300
+West,28,13673.03,0.28,0.27,300

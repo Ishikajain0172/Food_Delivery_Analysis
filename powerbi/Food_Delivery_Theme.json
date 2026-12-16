@@ -1,0 +1,15 @@
+{
+  "name": "Food Delivery",
+  "dataColors": ["#2F6690", "#D9622B", "#6B7280", "#3A7CA5", "#E8A87C", "#9CA3AF", "#16425B", "#B5472B"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#2F6690",
+  "good": "#2F6690",
+  "bad": "#D9622B",
+  "neutral": "#6B7280",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1F2937" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#1F2937" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F2937" }
+  }
+}

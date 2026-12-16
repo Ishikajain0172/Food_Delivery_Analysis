@@ -1,0 +1,51 @@
+restaurant_name,cuisine,orders,missing_ratings,missing_rating_pct,overall_missing_pct
+Blue House,North Indian,16,4,25.0,12.96
+Blue Tandoor,Biryani,8,2,25.0,12.96
+Blue Corner,Biryani,13,3,23.08,12.96
+Tasty Bowl,Chinese,80,15,18.75,12.96
+Green Corner,Pizza,105,19,18.1,12.96
+Green Tandoor,Biryani,258,46,17.83,12.96
+Blue Bowl,South Indian,12,2,16.67,12.96
+Red House,Biryani,395,64,16.2,12.96
+Urban House,Chinese,195,31,15.9,12.96
+Golden Tandoor,Biryani,347,54,15.56,12.96
+Royal Kitchen,North Indian,335,52,15.52,12.96
+Spice Kitchen,North Indian,150,23,15.33,12.96
+Blue Kitchen,Chinese,7,1,14.29,12.96
+Green Bowl,North Indian,78,11,14.1,12.96
+Happy Corner,South Indian,224,31,13.84,12.96
+Golden Bowl,North Indian,132,18,13.64,12.96
+Spice House,South Indian,206,28,13.59,12.96
+Royal Tandoor,Biryani,199,27,13.57,12.96
+Spice Tandoor,North Indian,207,28,13.53,12.96
+Red Tandoor,South Indian,111,15,13.51,12.96
+Classic House,North Indian,200,27,13.5,12.96
+Green House,Pizza,141,19,13.48,12.96
+Classic Bowl,Pizza,306,41,13.4,12.96
+Classic Kitchen,South Indian,84,11,13.1,12.96
+Tasty Tandoor,South Indian,191,25,13.09,12.96
+Happy Bowl,Biryani,285,37,12.98,12.96
+Royal Corner,North Indian,262,34,12.98,12.96
+Urban Corner,North Indian,325,42,12.92,12.96
+Urban Tandoor,Chinese,171,22,12.87,12.96
+Urban Kitchen,Biryani,314,40,12.74,12.96
+Golden Kitchen,South Indian,189,24,12.7,12.96
+Golden Corner,Pizza,112,14,12.5,12.96
+Happy House,North Indian,331,41,12.39,12.96
+Red Kitchen,Biryani,115,14,12.17,12.96
+Spice Bowl,South Indian,321,39,12.15,12.96
+Royal House,Chinese,165,20,12.12,12.96
+Green Kitchen,Chinese,251,30,11.95,12.96
+Red Bowl,Chinese,306,36,11.76,12.96
+Happy Kitchen,South Indian,153,18,11.76,12.96
+Classic Corner,Biryani,298,35,11.74,12.96
+Golden House,Biryani,309,35,11.33,12.96
+Tasty House,Pizza,106,12,11.32,12.96
+Urban Bowl,North Indian,328,36,10.98,12.96
+Spice Corner,Pizza,366,39,10.66,12.96
+Red Corner,Chinese,282,29,10.28,12.96
+Royal Bowl,Biryani,246,25,10.16,12.96
+Happy Tandoor,Pizza,217,22,10.14,12.96
+Tasty Kitchen,North Indian,91,9,9.89,12.96
+Classic Tandoor,Pizza,181,17,9.39,12.96
+Tasty Corner,Chinese,159,14,8.81,12.96

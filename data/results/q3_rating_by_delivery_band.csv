@@ -1,0 +1,6 @@
+delivery_band,orders,rated_orders,missing_ratings,missing_rating_pct,avg_rating
+1. Under 30 min,3429,2979,450,13.12,3.84
+2. 30 to 44 min,5190,4517,673,12.97,3.85
+3. 45 min up to limit,498,445,53,10.64,3.91
+4. Long (above IQR limit),490,429,61,12.45,2.69
+5. Time not recorded,276,232,44,15.94,3.78
