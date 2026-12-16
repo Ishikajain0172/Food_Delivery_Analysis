@@ -15,5 +15,5 @@ delivery times and restaurant rankings.
 - [x] Synthetic dataset
 - [x] Python cleaning
 - [x] SQL analysis
-- [ ] Power BI dashboard
-- [ ] Final report
+- [x] Power BI dashboard
+- [x] Final report
